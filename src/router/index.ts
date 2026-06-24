@@ -11,10 +11,12 @@ import investments from './investments';
 import optimize from './optimize';
 import nerTraining from './nerFeedback';
 import txnClassifier from './txnClassifier';
+import test from './test';
 
 const router = express.Router();
 
 export default (): express.Router => {
+  test(router);
   auth(router);
   masterData(router);
   accounts(router);

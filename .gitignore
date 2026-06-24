@@ -32,6 +32,7 @@ npm-debug.log
 .DS_Store
 
 .env
+app.env.yaml
 
 .venv
 
